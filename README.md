@@ -24,7 +24,7 @@
 
 <h3><code>devarsh@github ~ $ ./languages.sh</code></h3>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dp0503&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=7d8590&text_color=7d8590" alt="Devarsh's Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dp0503&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=7d8590&text_color=7d8590" alt="Devarsh's Top Languages" />
 
 <br>
 <br>
